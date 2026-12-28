@@ -1,0 +1,50 @@
+{
+  "name": "dsh-text-zoom",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 文本与界面缩放插件：支持仅对话文本缩放与整页缩放、顶栏快捷按钮、设置页集成、悬浮胶囊、Ctrl+滚轮与快捷键调节。",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "BlackIvory-lab",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlackIvory-lab/dsh-text-zoom.git"
+  },
+  "homepage": "https://github.com/BlackIvory-lab/dsh-text-zoom#readme",
+  "bugs": {
+    "url": "https://github.com/BlackIvory-lab/dsh-text-zoom/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "zoom",
+    "font-size",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "install-windows.ps1",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

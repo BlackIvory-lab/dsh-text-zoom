@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-text-zoom
+      name: 'dsh-text-zoom'
+      config:
+        enabled: true
